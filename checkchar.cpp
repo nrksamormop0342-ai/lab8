@@ -3,15 +3,15 @@
 using namespace std;
 
 int main(){
-int i = 0;
+    int i = 0;
 
-while(i < 58){
+    while(i < 58){
 
-    char x = 'A'+i;
+        char x = 'A'+i;
 
-    cout << x;
+        cout << x;
 
-    i++;
+        i++;
 
-}
+    }
 }
